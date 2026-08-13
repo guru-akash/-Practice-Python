@@ -1,0 +1,20 @@
+body {
+    display :flex;
+    align-items :center;
+    justify-content: center;
+    margin-top: 150px;
+    text-align: left;
+
+}
+table,th,td{
+    border: 1px solid black;
+}
+
+th,td{
+    padding: 10px;
+}
+
+th{
+    background:#007bff;
+    color:white;
+}
